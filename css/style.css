@@ -394,11 +394,11 @@ body.menu-open .menu-info { opacity: 1; transform: none; }
 .about-collage figure { margin: 0; position: absolute; overflow: hidden; }
 .ac-main {
   left: 0; top: 0; width: 66%; height: 88%;
-  border-radius: 999px 999px 12px 12px;
+  /* border-radius: 999px 999px 12px 12px;
   background:
     radial-gradient(ellipse at 50% 35%, rgba(247, 224, 124, .3), transparent 60%),
     linear-gradient(180deg, var(--burgundy), var(--maroon));
-  box-shadow: 0 40px 70px -35px rgba(42, 5, 16, .8);
+  box-shadow: 0 40px 70px -35px rgba(42, 5, 16, .8); */
   display: grid; place-items: center;
 }
 .ac-main::after { content: ""; position: absolute; inset: 14px; border-radius: inherit; border: 1px solid rgba(247, 224, 124, .35); pointer-events: none; }
